@@ -1,6 +1,8 @@
 # 7 A)DESIGN-AND-ANALYSIS-OF-HORN-ANTENNA-USING-CST-MICROWAVE-STUDIO
 
-**Aim of the Experiment:** To design a Horn antenna operating at 5.5 GHz and to find the directivity andHalf power beam width form the radiation patterns.
+**Aim of the Experiment:**
+
+To design a Horn antenna operating at 5.5 GHz and to find the directivity andHalf power beam width form the radiation patterns.
 Software to be used: CST studio suite 2019 (Student edition)
 
 **Design:**
@@ -42,5 +44,22 @@ U a	L  2 we get a=110 mm for both E and H plane.
 **Conclusion**
 
 From this Experiment we have Designed a Horn-antenna which is Operating at a frequency of 5.5 GHz,from this we have Found the S11 C/s,Directivity and Radiation Pattern. From which we found that the Directivity to be near 15
+
+### Result:
+
+```
+The horn antenna was designed and simulated using CST Microwave Studio.
+Antenna Type: Pyramidal Horn Antenna
+Operating Frequency: 5.5 GHz
+Wavelength (λ): 54.54 mm
+Aperture Size (a): 110 mm (E-plane & H-plane)
+Horn Length (L): 160 mm
+Flare Angle (θ): ≈ 38°
+Return Loss (S11): Better than –25 dB at 5.5 GHz
+Directivity (D): ≈ 15 dB
+Half Power Beam Width (HPBW): ≈ 26°
+Half Power Beam Width (HPBW): ≈ 26° Hence, the designed horn antenna provides good impedance matching, high directivity, and a narrow beam width suitable for microwave applications.
+```
+
 
 
